@@ -99,3 +99,8 @@ h1 span,h2 span{color:var(--accent-strong)}
   .navigation a{flex:0 0 auto;white-space:nowrap}
   .project-grid{grid-template-columns:1fr}
 }
+
+
+/* Text-only header identity; favicon remains configured in HTML. */
+.brand{color:var(--text);font-family:"Space Grotesk",sans-serif;font-size:1.12rem;font-weight:700;letter-spacing:-.04em;text-decoration:none;white-space:nowrap}
+.brand span{color:var(--accent-strong)}
