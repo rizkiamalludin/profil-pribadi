@@ -32,4 +32,23 @@
       // Preferensi hanya berlaku selama halaman terbuka.
     }
   });
+
+  // Tandai bagian yang sedang dibaca pada navigasi.
+  const navLinks = [...document.querySelectorAll('.navigation a[href^="#"]')];
+  const sections = navLinks
+    .map((link) => document.querySelector(link.getAttribute("href")))
+    .filter(Boolean);
+
+  if ("IntersectionObserver" in window && sections.length) {
+    const linkById = new Map(navLinks.map((link) => [link.hash.slice(1), link]));
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        for (const link of navLinks) link.removeAttribute("aria-current");
+        linkById.get(entry.target.id)?.setAttribute("aria-current", "location");
+      }
+    }, { rootMargin: "-120px 0px -58% 0px", threshold: 0 });
+
+    sections.forEach((section) => observer.observe(section));
+  }
 })();
