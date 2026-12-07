@@ -1,5 +1,4 @@
 (() => {
-  const body = document.body;
   const header = document.querySelector(".site-header");
   const year = document.getElementById("year");
   const progress = document.querySelector(".page-progress span");
