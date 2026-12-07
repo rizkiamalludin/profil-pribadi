@@ -19,8 +19,6 @@
 .project-card-top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--muted);font-size:.53rem;font-weight:700;letter-spacing:.12em}
 .project-card-art{display:grid;place-items:center;min-height:175px;margin:20px 0;background:linear-gradient(135deg,#183456,#702039);border:1px solid var(--line);overflow:hidden}
 .project-card-art span{font-family:var(--serif);font-size:3.2rem;line-height:1;color:var(--cream);letter-spacing:.08em;text-align:center}
-.astra-art{background:radial-gradient(circle at 50% 50%,rgba(226,189,121,.25),transparent 38%),linear-gradient(135deg,#101b39,#3b2052)}
-.astra-art span{font-size:2.6rem;letter-spacing:.16em}
 .project-card h3{margin:0 0 12px;font-family:var(--serif);font-size:1.65rem;font-weight:500;line-height:1.2}
 .project-card>p,.project-card details p{color:var(--muted);font-size:.82rem}
 .project-card details{padding-top:12px;border-top:1px solid var(--line)}
