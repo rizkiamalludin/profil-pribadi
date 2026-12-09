@@ -207,8 +207,12 @@ h2 em{color:var(--olive-bright);font-weight:500}
   .section-title-row>p{margin-top:18px}
   .featured-project{grid-template-columns:1fr}
   .project-visual{min-height:250px}
-  .project-info{padding:26px}\n  .project-word{font-size:2.35rem}
-  .project-grid{grid-template-columns:1fr}\n  .project-card{grid-template-columns:1fr;grid-template-rows:auto}\n  .project-card-top,.project-card-art,.project-card h3,.project-card>p,.project-card details{grid-column:1;grid-row:auto}\n  .project-card-art{min-height:190px;margin:0 0 22px}
+  .project-info{padding:26px}
+  .project-word{font-size:2.35rem}
+  .project-grid{grid-template-columns:1fr}
+  .project-card{grid-template-columns:1fr;grid-template-rows:auto}
+  .project-card-top,.project-card-art,.project-card h3,.project-card>p,.project-card details{grid-column:1;grid-row:auto}
+  .project-card-art{min-height:190px;margin:0 0 22px}
   .next-project{grid-template-columns:38px 1fr 24px;gap:12px}
   .interest-list article{grid-template-columns:32px 1fr 20px;gap:12px}
   .interest-list article p{grid-column:2/3}
