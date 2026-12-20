@@ -229,3 +229,27 @@ h2 em{color:var(--olive-bright);font-weight:500}
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .reveal{opacity:1;transform:none}
 }
+
+
+/* Layout safety: prevent text and controls from colliding at narrow widths. */
+.hero-copy{padding-top:clamp(150px,16vw,190px)}
+.hero-copy h1,.cv-hero h1{max-width:100%;overflow-wrap:anywhere}
+.navigation{min-width:0;flex-wrap:wrap}
+.navigation a,.header-index,.brand-name{white-space:nowrap}
+.project-info,.project-card,.cv-section-content,.contact-layout>div{min-width:0}
+.project-info p,.project-card p,.cv-section-content p,.intro-copy p,.journey-content p{overflow-wrap:anywhere}
+.cv-hero .eyebrow{margin-top:8px}
+.cv-hero h1{line-height:1.02}
+.cv-contact a{min-width:0;flex-wrap:wrap}
+.cv-contact a strong{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){
+  .hero-copy{padding-top:clamp(145px,20vw,180px)}
+  .navigation{flex-wrap:nowrap}
+}
+@media(max-width:620px){
+  .hero-copy{padding-top:150px}
+  .cv-hero h1{font-size:clamp(2.9rem,13vw,4.8rem);letter-spacing:-.075em}
+  .cv-meta{gap:10px 16px;line-height:1.6}
+  .cv-actions{align-items:stretch}
+  .cv-action{width:100%;text-align:center}
+}
