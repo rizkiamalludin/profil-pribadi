@@ -262,3 +262,57 @@ h2 em{color:var(--olive-bright);font-weight:500}
 .project-tech-note{margin:0 0 12px;font-size:.7rem}
 .project-disclosure{margin:26px 0 0;padding-top:18px;border-top:1px solid var(--line)}
 @media(max-width:620px){.orion-capabilities li{grid-template-columns:1fr;gap:2px}}
+
+
+/* Project concept mockups and clearer project actions */
+.orion-mockup{display:grid;place-items:center;padding:28px;background:radial-gradient(circle at 50% 40%,rgba(165,161,122,.2),transparent 62%),#1d211b}
+.mockup-window{width:min(100%,440px);border:1px solid rgba(233,228,215,.2);border-radius:12px;overflow:hidden;background:#171a16;box-shadow:0 24px 70px rgba(0,0,0,.32);transform:rotate(-2deg)}
+.mockup-topbar{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;border-bottom:1px solid var(--line);font-size:.68rem;letter-spacing:.13em}
+.mockup-brand b{color:var(--olive-bright)}
+.mockup-window-dots{font-size:.5rem;letter-spacing:.25em;color:var(--muted)}
+.mockup-chat{display:grid;grid-template-columns:105px 1fr;min-height:225px}
+.mockup-sidebar{display:flex;flex-direction:column;gap:14px;padding:18px 12px;border-right:1px solid var(--line);color:var(--olive-bright);font-size:.62rem;letter-spacing:.12em}
+.mockup-sidebar i{display:block;width:80%;height:5px;border-radius:9px;background:rgba(233,228,215,.13)}
+.mockup-sidebar small{margin-top:auto;color:var(--muted);font-size:.48rem}
+.mockup-conversation{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:18px}
+.mockup-conversation>small{color:var(--olive-bright);font-size:.5rem;letter-spacing:.16em}
+.mockup-conversation>strong{font-family:var(--serif);font-size:1.05rem;font-weight:500}
+.mockup-user,.mockup-answer{max-width:95%;margin:0;padding:9px 11px;border-radius:9px;font-size:.58rem;line-height:1.5}
+.mockup-user{align-self:flex-end;background:#34382e;color:var(--paper)}
+.mockup-answer{background:#252a22;color:var(--paper-dim)}
+.mockup-input{display:flex;justify-content:space-between;width:100%;margin-top:auto;padding:8px 10px;border:1px solid var(--line);border-radius:7px;color:var(--muted);font-size:.55rem}
+.mockup-input b{color:var(--olive-bright)}
+.project-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.project-button{display:inline-flex;align-items:center;gap:22px;min-height:42px;padding:0 15px;border:1px solid rgba(197,189,141,.58);color:var(--olive-bright);font-size:.58rem;font-weight:700;letter-spacing:.12em;transition:background .2s,color .2s}
+.project-button:hover{background:var(--olive-bright);color:var(--ink)}
+.project-button span{font-size:.9rem}
+.project-detail{margin-top:16px;padding:16px 0 0;border-top:1px solid var(--line);scroll-margin-top:110px}
+.project-detail h4{margin:0 0 8px;color:var(--paper);font-family:var(--serif);font-size:1.2rem;font-weight:500}
+.project-detail p{margin:7px 0;color:var(--muted);font-size:.75rem}
+.project-detail strong{color:var(--paper-dim)}
+.project-card .project-detail{grid-column:1/-1}
+.ppsm-mockup{position:relative;display:grid;place-items:center;padding:17px;background:linear-gradient(145deg,#252b20,#171914)}
+.ppsm-browser{width:100%;overflow:hidden;border:1px solid rgba(233,228,215,.22);background:#e9e4d7;color:#25291f;box-shadow:0 16px 35px rgba(0,0,0,.3)}
+.ppsm-browser-bar{display:flex;gap:4px;padding:7px 9px;background:#d8d2c3}
+.ppsm-browser-bar span{width:5px;height:5px;border-radius:50%;background:#9a9888}
+.ppsm-site-nav{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;font-family:var(--serif);font-size:.8rem;font-weight:700}
+.ppsm-site-nav small{font-family:var(--sans);font-size:.35rem;letter-spacing:.06em}
+.ppsm-hero{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:165px;padding:24px 18px;background:linear-gradient(110deg,rgba(27,35,25,.94),rgba(55,64,44,.8)),linear-gradient(45deg,#a5a17a,#d6cba5);color:#f1eddf}
+.ppsm-hero>small{font-size:.38rem;letter-spacing:.12em}
+.ppsm-hero strong{font-family:var(--serif);font-size:1.25rem;font-weight:500;line-height:1.2}
+.ppsm-hero em{color:#d6ca9b}
+.ppsm-hero i{font-size:.42rem;font-style:normal;color:#d4d0c3}
+.ppsm-hero b{margin-top:5px;padding:6px 8px;border:1px solid rgba(241,237,223,.55);font-size:.38rem;letter-spacing:.08em}
+.ppsm-mockup-label{position:absolute;right:24px;bottom:24px;padding:5px 7px;background:rgba(23,25,20,.85);color:var(--olive-bright);font-size:.42rem;letter-spacing:.12em}
+.journey-tools{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 22px}
+.journey-tools span{padding:5px 9px;border:1px solid var(--line);color:var(--paper-dim);font-size:.62rem}
+@media(max-width:620px){
+  .orion-mockup{min-height:245px;padding:18px}
+  .mockup-chat{grid-template-columns:75px 1fr;min-height:205px}
+  .mockup-sidebar{padding:14px 8px}
+  .mockup-conversation{padding:13px 10px}
+  .mockup-conversation>strong{font-size:.9rem}
+  .ppsm-mockup{min-height:205px;padding:12px}
+  .ppsm-hero{min-height:145px;padding:17px 13px}
+  .ppsm-site-nav small{font-size:.29rem}
+}
