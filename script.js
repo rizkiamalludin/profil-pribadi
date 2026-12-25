@@ -37,7 +37,7 @@
   }
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const targets = document.querySelectorAll(".section-index,.hero-copy,.hero-art,.intro-copy,.featured-project,.next-project,.journey-content,.interest-list article,.achievement-card,.contact-layout");
+  const targets = document.querySelectorAll(".section-index,.hero-copy,.intro-copy,.featured-project,.journey-content,.interest-list article,.achievement-card,.contact-layout");
   if (!reduceMotion && "IntersectionObserver" in window) {
     const observer = new IntersectionObserver((entries, current) => {
       entries.forEach(entry => {
