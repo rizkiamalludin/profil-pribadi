@@ -316,3 +316,12 @@ h2 em{color:var(--olive-bright);font-weight:500}
   .ppsm-hero{min-height:145px;padding:17px 13px}
   .ppsm-site-nav small{font-size:.29rem}
 }
+
+
+/* Recognition certificate gallery */
+.certificate-image{margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.certificate-image-link{display:block;overflow:hidden;background:#e9e4d7;border:1px solid rgba(197,189,141,.22)}
+.certificate-image img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;object-position:center;background:#e9e4d7;transition:transform .35s ease}
+.certificate-image-link:hover img{transform:scale(1.015)}
+.certificate-image figcaption{margin-top:9px;color:var(--muted);font-size:.55rem;letter-spacing:.13em}
+@media(max-width:620px){.certificate-image img{max-height:none}}
