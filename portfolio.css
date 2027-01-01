@@ -303,7 +303,7 @@ h2 em{color:var(--olive-bright);font-weight:500}
 .ppsm-hero em{color:#d6ca9b}
 .ppsm-hero i{font-size:.38rem;font-style:normal;color:#d4d0c3}
 .ppsm-hero b{margin-top:3px;padding:5px 7px;border:1px solid rgba(241,237,223,.55);font-size:.38rem;letter-spacing:.08em}
-.ppsm-mockup-label{position:absolute;right:24px;bottom:24px;padding:5px 7px;background:rgba(23,25,20,.85);color:var(--olive-bright);font-size:.42rem;letter-spacing:.12em}
+.project-card-art .ppsm-mockup-label{position:absolute;z-index:2;right:18px;bottom:18px;padding:4px 6px;background:rgba(23,25,20,.88);color:var(--olive-bright);font-family:var(--sans);font-size:.42rem;line-height:1.2;letter-spacing:.1em;text-align:center;white-space:nowrap}
 .journey-tools{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 22px}
 .journey-tools span{padding:5px 9px;border:1px solid var(--line);color:var(--paper-dim);font-size:.62rem}
 @media(max-width:620px){
