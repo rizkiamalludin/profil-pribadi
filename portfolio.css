@@ -297,12 +297,12 @@ h2 em{color:var(--olive-bright);font-weight:500}
 .ppsm-browser-bar span{width:5px;height:5px;border-radius:50%;background:#9a9888}
 .ppsm-site-nav{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;font-family:var(--serif);font-size:.8rem;font-weight:700}
 .ppsm-site-nav small{font-family:var(--sans);font-size:.35rem;letter-spacing:.06em}
-.ppsm-hero{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:165px;padding:24px 18px;background:linear-gradient(110deg,rgba(27,35,25,.94),rgba(55,64,44,.8)),linear-gradient(45deg,#a5a17a,#d6cba5);color:#f1eddf}
-.ppsm-hero>small{font-size:.38rem;letter-spacing:.12em}
-.ppsm-hero strong{font-family:var(--serif);font-size:1.25rem;font-weight:500;line-height:1.2}
+.ppsm-hero{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-height:140px;padding:18px 15px;background:linear-gradient(110deg,rgba(27,35,25,.94),rgba(55,64,44,.8)),linear-gradient(45deg,#a5a17a,#d6cba5);color:#f1eddf}
+.ppsm-hero>small{font-size:.34rem;letter-spacing:.1em}
+.ppsm-hero strong{max-width:100%;font-family:var(--serif);font-size:1rem;font-weight:500;line-height:1.18;letter-spacing:-.025em}
 .ppsm-hero em{color:#d6ca9b}
-.ppsm-hero i{font-size:.42rem;font-style:normal;color:#d4d0c3}
-.ppsm-hero b{margin-top:5px;padding:6px 8px;border:1px solid rgba(241,237,223,.55);font-size:.38rem;letter-spacing:.08em}
+.ppsm-hero i{font-size:.38rem;font-style:normal;color:#d4d0c3}
+.ppsm-hero b{margin-top:3px;padding:5px 7px;border:1px solid rgba(241,237,223,.55);font-size:.38rem;letter-spacing:.08em}
 .ppsm-mockup-label{position:absolute;right:24px;bottom:24px;padding:5px 7px;background:rgba(23,25,20,.85);color:var(--olive-bright);font-size:.42rem;letter-spacing:.12em}
 .journey-tools{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 22px}
 .journey-tools span{padding:5px 9px;border:1px solid var(--line);color:var(--paper-dim);font-size:.62rem}
@@ -313,7 +313,7 @@ h2 em{color:var(--olive-bright);font-weight:500}
   .mockup-conversation{padding:13px 10px}
   .mockup-conversation>strong{font-size:.9rem}
   .ppsm-mockup{min-height:205px;padding:12px}
-  .ppsm-hero{min-height:145px;padding:17px 13px}
+  .ppsm-hero{min-height:128px;padding:14px 11px}.ppsm-hero strong{font-size:.88rem}.ppsm-hero>small{font-size:.3rem}
   .ppsm-site-nav small{font-size:.29rem}
 }
 
